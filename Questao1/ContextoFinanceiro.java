@@ -1,3 +1,5 @@
+package Questao1;
+
 public class ContextoFinanceiro {
     double capital;
     double volatilidade;

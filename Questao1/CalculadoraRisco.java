@@ -1,3 +1,5 @@
+package Questao1;
+
 public class CalculadoraRisco {
     private IRiscoStrategy estrategia;
 
